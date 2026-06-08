@@ -1,0 +1,6 @@
+@DynamodbAws_HostAddress = http://localhost:5159
+
+GET {{DynamodbAws_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
